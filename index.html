@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vidyut Avayav: - Electronics Components</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Fixed Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <span class="logo-text">Vidyut Avayav:</span>
+                    </div>
+                    <p class="tagline">India's Electronics Components Marketplace</p>
+                </div>
+                <div class="cart-icon" id="cart-icon">
+                    Cart <span class="cart-count" id="cart-count">0</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Filter Section -->
+            <div class="filters">
+                <input type="text" class="search-box" id="search-box" placeholder="Search 200+ components...">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="arduino">Arduino</button>
+                <button class="filter-btn" data-filter="raspberry">RPi</button>
+                <button class="filter-btn" data-filter="esp">ESP</button>
+                <button class="filter-btn" data-filter="sensors">Sensors</button>
+                <button class="filter-btn" data-filter="displays">Displays</button>
+                <button class="filter-btn" data-filter="motors">Motors</button>
+                <button class="filter-btn" data-filter="power">Power</button>
+                <button class="filter-btn" data-filter="wireless">Wireless</button>
+                <button class="filter-btn" data-filter="basic">Basic</button>
+            </div>
+
+            <!-- Products Count -->
+            <div class="products-count">
+                Showing <span id="products-count">0</span> products
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>Your Order</h2>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be added here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                Total: ₹<span id="cart-total">0.00</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">Place Order</button>
+            <button class="btn btn-outline clear-cart">Clear Order</button>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title">Product Name</h2>
+                <button class="close-modal" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-details">
+                    <div class="product-category" id="modal-category">Category</div>
+                    <div class="modal-price" id="modal-price">₹0.00</div>
+                    <p class="modal-description" id="modal-description">Product description will appear here.</p>
+                    
+                    <h3>Specifications</h3>
+                    <ul class="specs-list" id="modal-specs">
+                        <!-- Specifications will be added dynamically -->
+                    </ul>
+                    
+                    <div class="quantity-selector">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" min="1" value="1" class="quantity-input">
+                    </div>
+                    
+                    <div class="modal-actions">
+                        <button class="btn btn-primary" id="modal-add-to-cart">Add to Order</button>
+                        <button class="btn btn-outline">Save for Later</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<!-- Fixed Footer - Compact -->
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3 class="footer-heading">Vidyut Avayava</h3>
+                <p style="font-size: 0.75rem;">Your trusted electronics components supplier</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="footer-heading">Contact</h3>
+                <ul class="contact-info">
+                    <li>📞 Coming Soon</li>
+                    <li>✉️Coming Soon </li>
+            </div>
+        
+        
+        </div>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
